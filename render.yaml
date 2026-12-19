@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: workspace-agent
+    runtime: docker
+    envVars:
+      - key: WORKSPACE_MODE
+        value: mock
+      - key: APP_API_KEY
+        sync: false
+      - key: DATABASE_PATH
+        value: /data/workspace.db
+      - key: GRAPH_DATABASE_PATH
+        value: /data/graph.db
+    disk:
+      name: workspace-data
+      mountPath: /data
+      sizeGB: 1

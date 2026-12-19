@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {background:#f4f6fa;color:#172337;font-family:Inter,system-ui,sans-serif}
+button {cursor:pointer}
+.panel {background:white;border:1px solid #dce3ed;border-radius:16px;padding:22px}
